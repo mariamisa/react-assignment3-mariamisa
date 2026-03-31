@@ -1,0 +1,48 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  flex: 0 0 40px;
+}
+
+.info {
+  flex: 1;
+}
+
+.shareBtn {
+  border-radius: 50px;
+  width: 30px;
+  height: 30px;
+  border: none;
+  cursor: pointer;
+  flex: 0 0 30px;
+  background-color: var(--clr-lightGrayishBlue);
+}
+
+.shareBtn:hover {
+  background-color: var(--clr-grayishBlue);
+}
+
+.name {
+  color: var(--clr-veryDarkGrayishBlue);
+  font-size: var(--font-paragraph);
+  font-weight: var(--fw-bold);
+}
+
+.date {
+  font-size: var(--font-paragraph);
+  font-weight: var(--fw-regular);
+  color: var(--clr-grayishBlue);
+}
+
+.shareImage {
+  display: inline;
+}
